@@ -37,12 +37,17 @@ export class CustomersComponent implements OnInit {
   initColumns(): void {
     this.customersTableColumns = [
       {
-        name: 'customers name',
-        dataKey: 'name'
+        key: 'name',
+        label: 'customers name',
+        sortable: true,
+        sortKey: (row: Customer) => row.name?.toLowerCase()
       },
       {
-        name: 'customers age',
-        dataKey: 'age'
+        key: 'age',
+        label: 'customers age',
+        align: 'right',
+        sortable: true,
+        sortKey: (row: Customer) => row.age
       }
     ];
   }

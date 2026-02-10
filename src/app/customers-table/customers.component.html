@@ -1,4 +1,9 @@
 <custom-table
   [tableData]="customers"
+  [isFilterable]="true"
+  [isPageable]="true"
+  [paginationSizes]="[2, 4, 6]"
+  [defaultPageSize]="4"
+  [isSortable]="true"
   [tableColumns]="customersTableColumns">
 </custom-table>
